@@ -1,0 +1,42 @@
+{
+  "name": "social-gather",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build:single": "vite build --config vite.single.config.ts",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "fake": "tsx scripts/make-fake.ts",
+    "speed": "tsx scripts/speed.ts",
+    "population": "tsx scripts/population.ts"
+  },
+  "dependencies": {
+    "@fontsource/archivo-narrow": "^5.3.1",
+    "@fontsource/courier-prime": "^5.3.1",
+    "@fontsource/nanum-pen-script": "^5.3.1",
+    "@fontsource/reenie-beanie": "^5.3.1",
+    "@fontsource/rozha-one": "^5.3.1",
+    "@fontsource/saira-stencil-one": "^5.3.1",
+    "@fontsource/unifrakturmaguntia": "^5.3.1",
+    "@zip.js/zip.js": "^2.28.0",
+    "html-to-image": "^1.11.13",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "oxlint": "^1.98.0",
+    "tsx": "^4.23.16",
+    "typescript": "~7.1.2",
+    "vite": "^8.4.5",
+    "vite-plugin-singlefile": "^2.3.4",
+    "vitest": "^5.1.2"
+  }
+}
