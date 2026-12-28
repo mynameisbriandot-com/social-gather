@@ -1,0 +1,19 @@
+/* Social Gather colours: "the mix".
+   Ink navy = the night the stories sit on; paper = photocopies and pages; red and marigold = the only loud colours,
+   used where paper is torn, on buttons and on the words that matter; green = done, right.
+   Avoided on purpose: Instagram's pink-purple gradient, and saffron next to green in stripes. */
+:root {
+  --ink: #14162a;
+  --ink-soft: #4a4c60;
+  --paper: #f1f0ec;
+  --sheet: #fcfbf8;
+  --cream: #fff3dc;
+  --red: #d3261c;         /* on paper: 4.6 to 1 */
+  --red-bright: #ff4a38;  /* on ink */
+  --sun: #ffc22e;
+  --green: #2f8f4e;
+  --line: rgb(20 22 42 / .28);
+  --display: 'Rozha One', 'Playfair Display', Georgia, serif;
+  --font: 'Archivo Narrow', 'Arial Narrow', 'Roboto Condensed', Arial, sans-serif;
+  --hand: 'Nanum Pen Script', 'Segoe Print', cursive;
+}

@@ -1,0 +1,10 @@
+/* All fonts ship with the app (npm packages from Fontsource, SIL Open Font License), so nothing is loaded from
+   another site. Only the Latin letters are included; anything else falls back to the phone's own font. */
+@font-face { font-family: 'Rozha One'; font-weight: 400; font-display: swap; src: url('@fontsource/rozha-one/files/rozha-one-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Archivo Narrow'; font-weight: 500; font-display: swap; src: url('@fontsource/archivo-narrow/files/archivo-narrow-latin-500-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Archivo Narrow'; font-weight: 700; font-display: swap; src: url('@fontsource/archivo-narrow/files/archivo-narrow-latin-700-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Nanum Pen Script'; font-weight: 400; font-display: swap; src: url('@fontsource/nanum-pen-script/files/nanum-pen-script-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'UnifrakturMaguntia'; font-weight: 400; font-display: swap; src: url('@fontsource/unifrakturmaguntia/files/unifrakturmaguntia-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Courier Prime'; font-weight: 400; font-display: swap; src: url('@fontsource/courier-prime/files/courier-prime-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Reenie Beanie'; font-weight: 400; font-display: swap; src: url('@fontsource/reenie-beanie/files/reenie-beanie-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Saira Stencil One'; font-weight: 400; font-display: swap; src: url('@fontsource/saira-stencil-one/files/saira-stencil-one-latin-400-normal.woff2') format('woff2'); }

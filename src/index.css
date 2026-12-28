@@ -1,0 +1,25 @@
+@import './art/fonts.css';
+@import './theme/tokens.css';
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body, #root { margin: 0; min-height: 100%; }
+body { font-family: var(--font); font-weight: 500; font-size: 17px; line-height: 1.45; color: var(--ink); background: linear-gradient(rgb(241 240 236 / .62) 0 0), var(--paper) url('./art/img/paper.webp') 0 0 / 120px; -webkit-font-smoothing: antialiased; }
+h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.04; text-wrap: balance; }
+a { color: var(--red); }
+b, strong { font-weight: 700; }
+button, input, textarea { font: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+
+/* buttons are sewn-on patches: a flat colour with a running stitch along the edge */
+.btn-primary, .btn-ghost { position: relative; display: inline-block; padding: 11px 20px; border: 0; border-radius: 3px; font-weight: 700; font-size: 17px; line-height: 1.2; text-align: center; text-decoration: none; outline-offset: 3px; }
+.btn-primary { background: var(--red); color: #fff; }
+.btn-primary::after { content: ''; position: absolute; inset: 4px; border: 1.5px dashed rgb(255 243 220 / .75); border-radius: 2px; pointer-events: none; }
+.btn-primary:hover:not(:disabled) { background: #b71d14; }
+.btn-ghost { background: none; color: var(--ink); box-shadow: inset 0 0 0 2px var(--ink); }
+.btn-ghost:hover:not(:disabled) { background: var(--ink); color: var(--cream); }
+.btn-primary:active:not(:disabled), .btn-ghost:active:not(:disabled) { translate: 0 1px; }
+.btn-primary:disabled, .btn-ghost:disabled { opacity: .55; cursor: progress; }
+.btn-lg { padding: 16px 28px; font-size: 19px; }
+.linkish { background: none; border: 0; color: var(--red); text-decoration: underline; text-underline-offset: 3px; padding: 4px 0; font-size: 16px; font-weight: 700; }

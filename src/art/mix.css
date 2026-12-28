@@ -1,0 +1,38 @@
+/* "The mix": photocopies in black and white, colour only where the paper is torn, one stitched thing per idea,
+   jokes on torn notes. Everything is measured in --u, one 360th of the slide's width. */
+.stitch { display: block; flex: none; filter: drop-shadow(0 calc(3 * var(--u)) calc(3 * var(--u)) rgb(5 6 20 / .45)); }
+.cut { position: absolute; max-width: none; }
+
+.note { position: relative; flex: none; filter: drop-shadow(0 calc(3 * var(--u)) calc(4 * var(--u)) rgb(5 6 20 / .42)); }
+.note-paper { position: absolute; inset: 0; background: #fcfbf8 url('./img/sheet.webp'); background-size: calc(120 * var(--u)); }
+.note.is-yellow .note-paper { background-image: linear-gradient(#ffd45e, #ffd45e); }
+.note-text { position: relative; margin: 0; padding: calc(11 * var(--u)) calc(16 * var(--u)) calc(12 * var(--u)); font: 400 calc(21.5 * var(--u))/.98 'Nanum Pen Script', 'Segoe Print', cursive; color: #14162a; text-align: center; }
+.slip { position: relative; filter: drop-shadow(0 calc(2 * var(--u)) calc(3 * var(--u)) rgb(5 6 20 / .28)); color: #14162a; }
+.slip-in { position: relative; padding: calc(9 * var(--u)) calc(14 * var(--u)); }
+
+.hero { position: absolute; left: 0; right: 0; top: 0; overflow: hidden; }
+.hero-layer, .hero-under, .hero-rim, .hero-shadow, .rays { position: absolute; inset: 0; }
+.hero-layer.is-paper { background: #f1f0ec url('./img/paper.webp'); background-size: calc(120 * var(--u)); }
+.hero-under, .hero-rim { background: #fcfbf8; }
+.hero-shadow { filter: drop-shadow(0 calc(1.5 * var(--u)) calc(2.5 * var(--u)) rgb(5 6 20 / .5)); }
+.rays { background: repeating-conic-gradient(from 3deg at var(--sx) var(--sy), #d62e28 0 5.8deg, #fabe26 6.2deg 11.8deg, #d62e28 12deg); }
+.garland { position: absolute; max-width: none; filter: drop-shadow(0 calc(5 * var(--u)) calc(5 * var(--u)) rgb(5 6 20 / .5)); }
+.framed .frame { position: absolute; overflow: hidden; }
+.frame-line { position: absolute; border: calc(1.8 * var(--u)) solid currentColor; box-sizing: border-box; }
+.frame-line.is-thin { border-width: calc(1.2 * var(--u)); }
+
+.pair { position: relative; overflow: hidden; outline: calc(1.8 * var(--u)) solid #14162a; }
+.tag { position: absolute; bottom: calc(7 * var(--u)); padding: calc(1.5 * var(--u)) calc(7 * var(--u)); background: #14162a; color: #fff3dc; font-weight: 700; font-size: calc(14.5 * var(--u)); line-height: 1.25; }
+.tag-l { left: calc(7 * var(--u)); }
+.tag-r { right: calc(7 * var(--u)); }
+
+.strip { position: absolute; left: 0; right: 0; bottom: 0; height: calc(42 * var(--u)); background-size: calc(84 * var(--u)) calc(42 * var(--u)); background-repeat: repeat-x; }
+.sbar { display: block; height: calc(15 * var(--u)); min-width: calc(5 * var(--u)); background-size: calc(30 * var(--u)); background-position: 0 50%; transform-origin: left; animation: grow 1s .4s cubic-bezier(.2,.7,.2,1) both; }
+.sbar.is-up { width: 100%; min-width: 0; min-height: calc(5 * var(--u)); background-position: 50% 100%; transform-origin: bottom; animation-name: growY; }
+@keyframes grow { from { transform: scaleX(0); } }
+@keyframes growY { from { transform: scaleY(0); } }
+
+/* the paper tears open */
+.tears { animation: tear .7s .35s cubic-bezier(.3,.8,.3,1) backwards; }
+@keyframes tear { from { clip-path: var(--shut); } }
+@media (prefers-reduced-motion: reduce) { .tears, .sbar { animation: none; } }

@@ -1,0 +1,28 @@
+/* the paper forms under the play button: compare with a friend, a note to next year, tester feedback */
+.cb { margin: 34px auto 0; max-width: 540px; text-align: left; padding: 22px 24px 24px; background: var(--sheet) url('../art/img/sheet.webp'); background-size: 120px; border: 2px solid var(--ink); }
+.cb h2 { font-size: 28px; margin: 0; }
+.cb-sub { margin: 8px 0 14px; line-height: 1.4; }
+.cb-small { display: block; margin: 10px 0 0; font-size: 15.5px; line-height: 1.4; }
+.cb-small input { margin-left: 6px; width: 9em; padding: 4px 2px; }
+.cb-label { display: block; margin-top: 18px; font-weight: 700; }
+.cb-small input, .cb-input { background: none; border: 0; border-bottom: 2px dashed var(--ink); border-radius: 0; color: var(--ink); }
+.cb-input { display: block; width: 100%; margin-top: 4px; padding: 8px 2px; font: 400 25px/1.15 var(--hand); resize: vertical; }
+.cb-input::placeholder { color: #6b6d80; opacity: 1; }
+.cb-small input:focus, .cb-input:focus { outline: none; border-bottom: 2px solid var(--red); }
+.code-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 14px; }
+.code-row .cb-small { margin: 0; }
+.code-row code { font: 700 20px/1 'Courier Prime', 'Courier New', monospace; letter-spacing: .03em; background: var(--sun); padding: 11px 12px 9px; overflow-wrap: anywhere; }
+.match { margin-top: 18px; padding: 18px 20px 20px; background: var(--ink) url('../art/img/ink.webp'); background-size: 120px; color: var(--cream); }
+.match-pct { font: 400 68px/.9 var(--display); margin: 0; color: var(--red-bright); }
+.match-who { margin: 8px 0 0; font-weight: 700; color: var(--sun); }
+.match-line { margin: 4px 0 0; font: 400 23px/1.12 var(--display); }
+
+/* tester feedback */
+.fb-q { margin-top: 14px; font-weight: 700; }
+.fb-q div { display: flex; gap: 8px; margin-top: 6px; }
+.fb-q button { flex: 1; min-height: 44px; border: 2px solid var(--ink); background: none; color: var(--ink); font-weight: 700; padding: 4px 6px; }
+.fb-q button:hover { background: var(--sun); }
+.fb-q button.is-on { background: var(--ink); color: var(--cream); }
+.fb-see { margin-top: 16px; font-size: 16px; }
+.fb-see summary { cursor: pointer; font-weight: 700; }
+.fb-see pre { white-space: pre-wrap; overflow-wrap: anywhere; background: var(--paper); padding: 12px; font: 400 13.5px/1.4 'Courier Prime', monospace; }
