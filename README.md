@@ -106,4 +106,4 @@ Not affiliated with Instagram or Meta.
 
 ## 📄 License
 
-[MIT](LICENSE) © 2026 Klaus
+[MIT](LICENSE) © 2026 Brian
