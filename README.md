@@ -6,7 +6,7 @@ Social Gather is an Instagram "wrapped": you give it the data export that Instag
 (the JSON files), and it turns your year into a swipeable story — your top chats, topics, habits,
 night-owl hours, a personality type, fun stats and a look ahead at next year.
 
-🔗 **Live site:** https://YOUR-SITE-LINK-HERE
+🔗 **Live site:** (https://preview-onfl--social-gather.amplify.app/)
 
 ---
 
